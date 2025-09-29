@@ -3,3 +3,8 @@
 *::after {
   box-sizing: border-box;
 }
+
+.error {
+  font-weight: bold;
+  color: red;
+}
