@@ -1,7 +1,11 @@
-# Project title - The Odin Project
+# Weather APP - The Odin Project
 
 ## Features
 
-## Technologies
+- Search for a city
+- Current weather
+- Today and tomorrow forecast
 
 ## Resources
+
+- [Visual Crossing Weather API](https://www.visualcrossing.com/weather-api/)
