@@ -1,10 +1,13 @@
 import getWeather from "./api.js";
+import { displayWeather } from "./dom.js";
+
+const cityEl = document.querySelector("#city");
+cityEl.focus();
 
 const formEl = document.querySelector("#form");
 formEl.addEventListener("submit", async (e) => {
   e.preventDefault();
 
-  const cityEl = document.querySelector("#city");
   const city = cityEl.value.trim();
   cityEl.value = "";
 
@@ -18,5 +21,7 @@ formEl.addEventListener("submit", async (e) => {
 
   const location = `${city}, ${country}`;
   const weather = await getWeather(location);
-  console.log(weather);
+  if (weather) {
+    displayWeather(weather);
+  }
 });

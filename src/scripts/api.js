@@ -1,13 +1,18 @@
+import { displayError } from "./dom.js";
+
 async function fetchData(location) {
   const API_KEY = "L58VB887Q64RABW74YJCD6JCU";
   try {
     const url = `https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/${location}?unitGroup=metric&key=${API_KEY}`;
     const response = await fetch(url);
+    if (!response.ok) {
+      throw Error();
+    }
+
     const data = await response.json();
     return data;
   } catch (error) {
-    console.error(error);
-    throw Error(error);
+    throw Error();
   }
 }
 
@@ -48,7 +53,6 @@ export default async function getWeather(location) {
 
     return weather;
   } catch (error) {
-    console.error(error);
-    throw Error(error);
+    displayError();
   }
 }

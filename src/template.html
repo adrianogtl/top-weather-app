@@ -3,15 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="https://fav.farm/%F0%9F%8C%A4%EF%B8%8F"
+      type="image/x-icon"
+    />
     <title>TOP Weather</title>
   </head>
   <body>
     <div class="container">
-      <div class="inner-container">
-        <div id="current-weather" class="current-weather"></div>
-        <div id="today" class="today"></div>
-        <div id="tomorrow" class="tomorrow"></div>
-      </div>
+      <h1 id="title">TOP Weather 🌤️</h1>
+      <div id="result" class="inner-container"></div>
       <form id="form" class="form">
         <input id="city" type="text" placeholder="City name" required />
         <select name="country" id="country" required>
@@ -272,7 +274,6 @@
           <option value="ZW">Zimbabwe</option>
         </select>
         <button type="submit">Search</button>
-        <p id="error" class="error"></p>
       </form>
     </div>
   </body>
